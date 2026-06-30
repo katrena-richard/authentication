@@ -11,16 +11,15 @@ ID.<br />
 - Windows 11
 <h2>Authentication Methods </h2>
 <p>
-<img width="1497" height="772" alt="image"
-src="https://github.com/user-attachments/assets/a5354ace-9dad-4583-90a3-2e0dfb74bad1" />
+<img width="1538" height="760" alt="AUTH" src="https://github.com/user-attachments/assets/0ea0e7b8-e4d4-4973-a8ad-e17c8143d7f3" />
 </p>
 <p>
 Assigned phone number as Authentication method for user Chris Walker.
 </p>
 <br />
 <p>
-<img width="1480" height="678" alt="image"
-src="https://github.com/user-attachments/assets/e0d96c87-4df3-459a-88bb-44fcabafb150" />
+<img width="1398" height="750" alt="JL AUTH" src="https://github.com/user-attachments/assets/edc6e748-85aa-48a1-b6cd-1c391694c440" />
+
 </p>
 <p>
 Assigned phone number as Authentication method for user Jordan Lee.
